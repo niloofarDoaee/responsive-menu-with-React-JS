@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'vazir';
+    src: url(../fonts/vazir.eot),
+    url(../fonts/vazir.ttf),
+    url(../fonts/vazir.woff),
+    url(../fonts/vazir.woff2);
+
+    font-weight: normal;
+    font-style: normal;
+    font-display:swap;
+
+}
